@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Poppins", "Nunito", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Nunito", "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --color-christmas-green: #0B6E4F;
+  --color-christmas-green-dark: #08543C;
+  --color-christmas-red: #C0392B;
+  --color-christmas-red-dark: #9B2C21;
+  --color-christmas-gold: #F4D35E;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #0B6E4F;
+    color: #FFFFFF;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.stock-scroll-row {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(244, 211, 94, 0.35) rgba(8, 84, 60, 0.5);
+}
+
+.stock-scroll-row::-webkit-scrollbar {
+  height: 6px;
+}
+
+.stock-scroll-row::-webkit-scrollbar-track {
+  background: rgba(8, 84, 60, 0.5);
+  border-radius: 9999px;
+}
+
+.stock-scroll-row::-webkit-scrollbar-thumb {
+  background: rgba(244, 211, 94, 0.4);
+  border-radius: 9999px;
+}

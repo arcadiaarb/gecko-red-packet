@@ -1,0 +1,6 @@
+{
+  "name": "Gecko Red Packet",
+  "description": "Solana tokenized stock red packet gifting app with a festive Christmas theme and CoinGecko price data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
