@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Poppins", "Nunito", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Nunito", "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --color-christmas-green: #0B6E4F;
+  --color-christmas-green-dark: #08543C;
+  --color-christmas-red: #C0392B;
+  --color-christmas-red-dark: #9B2C21;
+  --color-christmas-gold: #F4D35E;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #0B6E4F;
+    color: #FFFFFF;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.stock-scroll-row {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(244, 211, 94, 0.35) rgba(8, 84, 60, 0.5);
+}
+
+.stock-scroll-row::-webkit-scrollbar {
+  height: 6px;
+}
+
+.stock-scroll-row::-webkit-scrollbar-track {
+  background: rgba(8, 84, 60, 0.5);
+  border-radius: 9999px;
+}
+
+.stock-scroll-row::-webkit-scrollbar-thumb {
+  background: rgba(244, 211, 94, 0.4);
+  border-radius: 9999px;
+}
+/* ========== Wallet Adapter Theme Override ========== */
+
+/* Main connect button */
+.wallet-adapter-button {
+  background-color: #0B6E4F !important;
+  border: 1.5px solid rgba(244, 211, 94, 0.65) !important;
+  color: #F4D35E !important;
+  font-family: inherit !important;
+  font-weight: 700 !important;
+  font-size: 0.875rem !important;
+  border-radius: 0.75rem !important;
+  height: 40px !important;
+  padding: 0 1rem !important;
+  transition: all 0.15s ease !important;
+  box-shadow: none !important;
+}
+
+/* Hover state */
+.wallet-adapter-button:not([disabled]):hover {
+  background-color: #F4D35E !important;
+  color: #084C37 !important;
+  border-color: #F4D35E !important;
+}
+
+/* Active / pressed */
+.wallet-adapter-button:not([disabled]):active {
+  transform: scale(0.98);
+}
+
+/* When connected (shows address) */
+.wallet-adapter-button-trigger {
+  background: transparent !important;
+}
+
+/* Dropdown menu styling */
+.wallet-adapter-dropdown-list {
+  background: #08543C !important;
+  border: 1px solid rgba(244, 211, 94, 0.3) !important;
+  border-radius: 0.75rem !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35) !important;
+}
+
+.wallet-adapter-dropdown-list-item {
+  color: white !important;
+  font-weight: 600 !important;
+}
+
+.wallet-adapter-dropdown-list-item:hover {
+  background: #0B6E4F !important;
+  color: #F4D35E !important;
+}
+
+
+.wallet-adapter-modal-wrapper {
+  background: rgba(8, 67, 44, 0.85) !important;
+  backdrop-filter: blur(6px);
+}
+
+.wallet-adapter-modal {
+  background: #0B6E4F !important;
+  border: 1px solid rgba(244, 211, 94, 0.4) !important;
+  border-radius: 1rem !important;
+}
+
+.wallet-adapter-modal-title {
+  color: #F4D35E !important;
+  font-weight: 700 !important;
+}
+
+.wallet-adapter-modal-list li {
+  background: #08543C !important;
+  border: 1px solid rgba(244, 211, 94, 0.25) !important;
+  border-radius: 0.75rem !important;
+  margin-bottom: 0.5rem !important;
+}
+
+.wallet-adapter-modal-list li:hover {
+  background: #0B6E4F !important;
+  border-color: #F4D35E !important;
+}
+
+.wallet-adapter-modal-list .wallet-adapter-button {
+  background: transparent !important;
+  border: none !important;
+  color: white !important;
+  justify-content: flex-start !important;
+}
+
+.wallet-adapter-modal-list .wallet-adapter-button:hover {
+  color: #F4D35E !important;
+  background: transparent !important;
+}
