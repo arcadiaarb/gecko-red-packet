@@ -92,9 +92,7 @@ CoinGecko is the **pricing and discovery layer** for every asset in the app.
 - **Why RWA endpoints** — they report **on-chain tokenized market data**, not the underlying equity spot price. That's the correct price for an SPL token, not a share.
 - **Attribution** — "Data by CoinGecko API" appears on the stock cards and in the footer.
 
-> **`TODO`** — If the live fetch isn't wired into the UI yet, this section must say so. Run `grep -rn "rwas\|coingecko" src/` and confirm.
 
----
 
 ## ⛓️ How Solana is used
 
@@ -106,7 +104,7 @@ Solana is the **settlement layer** — the red packet is an SPL token transfer.
 - **Claim** — the recipient enters the claim code, the SDK builds a claim transaction, and the SPL token moves to the recipient's wallet. Status is read from chain.
 - **Cluster** — `TODO: state devnet or mainnet-beta explicitly.`
 
-> **`TODO`** — If create/claim is simulated, say so here. See the honest fallback I drafted.
+>  create/claim is simulated, say so here. .
 
 ---
 
@@ -195,14 +193,6 @@ Tokenized stocks are **tokens**, not shares. Redemption for underlying equity de
 ---
 
 ## 🛣️ Roadmap
-
-- [x] Christmas-themed UI with typed stock and red packet models
-- [x] Solana wallet connect
-- [x] CoinGecko RWA pricing for tokenized stocks
-- [ ] **`TODO`** — check below only if they work end-to-end
-- [ ] On-chain red packet creation (SPL token transfer)
-- [ ] On-chain red packet claim
-- [ ] Claim link sharing and QR codes
 
 ---
 
