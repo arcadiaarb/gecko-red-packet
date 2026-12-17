@@ -10,8 +10,8 @@ Built for the **Long Tail** hackathon on Superteam Earn — **Consumer Apps** tr
 
 ## 🎥 Demo
 
-**Video:** `TODO: paste your demo video link (≤3 min)`
-**Live app:** `TODO: paste your live URL`
+**Video:** https://x.com/heisarcadia/status/2132719647879200791?a=U1CMtNefhEVFTlwKifY&s=46
+**Live app:** https://gecko-red-packet.vercel.app
 **Repo:** https://github.com/arcadiaarb/gecko-red-packet
 
 The demo shows: connecting a Solana wallet → selecting a tokenized stock → creating a red packet → claiming it from a second wallet.
